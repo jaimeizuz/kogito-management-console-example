@@ -1,7 +1,9 @@
 ## Start Kogito app in Dev Mode
+If you want to run the Kogito app in dev mode (no docker compose, no management console):
 1. In the ```kogito-bpmn-app``` folder, execute the following command: ```mvn clean quarkus:dev```
 
 ## Start compose with Management Console
+If you want to run the Kogito app and the Management Console with OIDC integration:
 1. In the ```kogito-bpmn-app``` folder, execute the following command: ```mvn "-Pcontainer" clean package```
 2. In the root folder, execute the following command: ```docker compose -p kogito-management-console up -d```
 
